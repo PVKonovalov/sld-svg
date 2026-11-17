@@ -3,6 +3,7 @@ package cimimport
 import (
 	"fmt"
 	"io"
+	"maps"
 	"math"
 	"sort"
 	"strconv"
@@ -427,9 +428,7 @@ func withDerivedTerminals(terminals map[string][]slddoc.Point) map[string][]sldd
 		}
 	}
 	out := make(map[string][]slddoc.Point, len(terminals)+1)
-	for k, v := range terminals {
-		out[k] = v
-	}
+	maps.Copy(out, terminals)
 	out[shape] = derived
 	return out
 }
