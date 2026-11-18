@@ -1,5 +1,10 @@
 # RELEASE.md
 
+* 2026-11-18: `base.xml` gets shape 320006 (Arc-extinguishing contact, a Disconnector).
+* 2026-11-18: `base.xml` gets shape 60 (Zone division).
+* 2026-11-18: `base.xml` gets shape 130 (Device, an energy meter).
+* 2026-11-18: `base.xml` gets shape 102 (Display panel), drawn by slddoc's status tile writer.
+* 2026-11-18: `base.xml` gets shape 71 (Railway connection, disconnector), drawn as 162: slddoc's `Load` no longer rewrites 71 to 162.
 * 2026-11-17: `go fix ./...` (Go 1.26): `internal/cimimport` copies a terminal map with `maps.Copy` instead of a loop; no behavior change.
 * 2026-08-19: Implemented the `svg-text` CLI (`extract`/`inject` subcommands) for translating text embedded in single-line-diagram SVG files — `data-name="..."` attributes and `<text>`/`<tspan>` content — using byte-exact XML scanning and patching so untranslated parts of a file are never altered.
 * 2026-08-19: Added a per-SVG, semicolon-separated `key;source;translation` CSV translation-file format, keyed by a content hash so files can be freely reordered and re-extracted without losing existing translations.
