@@ -1,5 +1,6 @@
 # RELEASE.md
 
+* 2026-11-19: `base.xml` shape 172 (Capacitor bank) is xsde2svg's geometry: stem 11, bars at 27 and 31.
 * 2026-11-18: `base.xml` gets shape 320006 (Arc-extinguishing contact, a Disconnector).
 * 2026-11-18: `base.xml` gets shape 60 (Zone division).
 * 2026-11-18: `base.xml` gets shape 130 (Device, an energy meter).
